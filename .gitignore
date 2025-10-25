@@ -1,3 +1,4 @@
 report.md
 output.pdf
 flake.lock
+.direnv/*
